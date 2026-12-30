@@ -1,0 +1,7 @@
+{
+  "expo": {
+    "name": "sqlite-close",
+    "slug": "sqlite-close",
+    "platforms": ["web"]
+  }
+}
